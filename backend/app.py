@@ -16,7 +16,7 @@ app.add_middleware(
 
 # -------------------- MongoDB --------------------
 MONGO_URI = (
-    "mongodb+srv://db_user:test%40123@cluster0.zzoldhw.mongodb.net/"
+    "<MONGODB_CONNECTION_URL>"
     "?retryWrites=true&w=majority&appName=Cluster0"
 )
 

@@ -22,7 +22,7 @@ import json
 # MONGODB CONNECTION
 # ============================================================================
 MONGO_URI = (
-    "<MONGO_DB_CONNECTION_URL>",
+    "<MONGODB_CONNECTION_URL>"
     "?retryWrites=true&w=majority&appName=Cluster0"
 )
 
