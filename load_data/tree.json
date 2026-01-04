@@ -1,0 +1,690 @@
+{
+  "id": "fde",
+  "title": "FDE",
+  "type": "folder",
+  "items": [
+    {
+      "id": "fde-vibe",
+      "title": "Vibe Coding",
+      "type": "folder",
+      "items": [
+        {
+          "id": "fde-vibe-ats",
+          "title": "ATS Application",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-vibe-ats-project",
+              "title": "End-to-End ATS / Full-Stack Project",
+              "type": "video",
+              "video_id": "0sOvCWFmrtA",
+              "video_url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+              "video_title": "End-to-End ATS / Full-Stack Project",
+              "summary": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fde-fullstack",
+      "title": "Full Stack Development",
+      "type": "folder",
+      "items": [
+        {
+          "id": "fde-backend",
+          "title": "Backend",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-http",
+              "title": "HTTP Protocol & Internet Fundamentals",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-http-internet",
+                  "title": "How the Internet Works",
+                  "type": "video",
+                  "video_id": "zN8YNNHcaZc",
+                  "video_url": "https://youtu.be/zN8YNNHcaZc",
+                  "video_title": "How the Internet Works",
+                  "summary": null
+                },
+                {
+                  "id": "fde-http-overview",
+                  "title": "HTTP Overview",
+                  "type": "video",
+                  "video_id": "iYM2zFP3Zn0",
+                  "video_url": "https://www.youtube.com/watch?v=iYM2zFP3Zn0",
+                  "video_title": "HTTP Overview",
+                  "summary": null
+                },
+                {
+                  "id": "fde-http-status",
+                  "title": "HTTP Status Codes",
+                  "type": "video",
+                  "video_id": "qmpUfWN7hh4",
+                  "video_url": "https://youtu.be/qmpUfWN7hh4",
+                  "video_title": "HTTP Status Codes",
+                  "summary": null
+                }
+              ]
+            },
+            {
+              "id": "fde-python",
+              "title": "Python",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-python-basics",
+                  "title": "Python Basics (datatypes, loops, functions)",
+                  "type": "video",
+                  "video_id": "rfscVS0vtbw",
+                  "video_url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+                  "video_title": "Python Basics (datatypes, loops, functions)",
+                  "summary": null
+                },
+                {
+                  "id": "fde-fastapi",
+                  "title": "FastAPI Full Course",
+                  "type": "video",
+                  "video_id": "7t2alSnE2-I",
+                  "video_url": "https://www.youtube.com/watch?v=7t2alSnE2-I",
+                  "video_title": "FastAPI Full Course",
+                  "summary": null
+                },
+                {
+                  "id": "fde-pydantic",
+                  "title": "Pydantic",
+                  "type": "video",
+                  "video_id": "Vj-iU-8_xLs",
+                  "video_url": "https://www.youtube.com/watch?v=Vj-iU-8_xLs",
+                  "video_title": "Pydantic",
+                  "summary": null
+                },
+                {
+                  "id": "fde-fastapi-bg",
+                  "title": "Background Tasks (FastAPI)",
+                  "type": "video",
+                  "video_id": "J_5pABCGVfc",
+                  "video_url": "https://youtu.be/J_5pABCGVfc",
+                  "video_title": "Background Tasks (FastAPI)",
+                  "summary": null
+                },
+                {
+                  "id": "fde-fastapi-routing",
+                  "title": "Server-Side Routing (FastAPI)",
+                  "type": "video",
+                  "video_id": "5GorMC2lPpk",
+                  "video_url": "https://www.youtube.com/watch?v=5GorMC2lPpk",
+                  "video_title": "Server-Side Routing (FastAPI)",
+                  "summary": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fde-frontend",
+          "title": "Frontend",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-html-jinja",
+              "title": "HTML & Jinja2 Templates",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-html",
+                  "title": "HTML Crash Course",
+                  "type": "video",
+                  "video_id": "UB1O30fR-EE",
+                  "video_url": "https://www.youtube.com/watch?v=UB1O30fR-EE",
+                  "video_title": "HTML Crash Course",
+                  "summary": null
+                },
+                {
+                  "id": "fde-jinja",
+                  "title": "Jinja2 Templates",
+                  "type": "video",
+                  "video_id": "bxhXQG1qJPM",
+                  "video_url": "https://www.youtube.com/watch?v=bxhXQG1qJPM",
+                  "video_title": "Jinja2 Templates",
+                  "summary": null
+                }
+              ]
+            },
+            {
+              "id": "fde-html-forms",
+              "title": "HTML Forms",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-html-forms-video",
+                  "title": "HTML Forms Explained",
+                  "type": "video",
+                  "video_id": "fNcJuPIZ2WE",
+                  "video_url": "https://www.youtube.com/watch?v=fNcJuPIZ2WE",
+                  "video_title": "HTML Forms Explained",
+                  "summary": null
+                }
+              ]
+            },
+            {
+              "id": "fde-react",
+              "title": "React JS",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-react-basics",
+                  "title": "React Fundamentals",
+                  "type": "video",
+                  "video_id": "bMknfKXIFA8",
+                  "video_url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+                  "video_title": "React Fundamentals",
+                  "summary": null
+                },
+                {
+                  "id": "fde-react-vite",
+                  "title": "Vite + React Setup",
+                  "type": "video",
+                  "video_id": "M1GS1SaxAiY",
+                  "video_url": "https://youtu.be/M1GS1SaxAiY",
+                  "video_title": "Vite + React Setup",
+                  "summary": null
+                },
+                {
+                  "id": "fde-react-cors",
+                  "title": "CORS",
+                  "type": "video",
+                  "video_id": "4KHiSt0oLJ0",
+                  "video_url": "https://www.youtube.com/watch?v=4KHiSt0oLJ0",
+                  "video_title": "CORS",
+                  "summary": null
+                },
+                {
+                  "id": "fde-tailwind",
+                  "title": "Tailwind CSS",
+                  "type": "video",
+                  "video_id": "ft30zcMlFao",
+                  "video_url": "https://www.youtube.com/watch?v=ft30zcMlFao",
+                  "video_title": "Tailwind CSS",
+                  "summary": null
+                },
+                {
+                  "id": "fde-shadcn",
+                  "title": "Shadcn UI",
+                  "type": "video",
+                  "video_id": "urlCrgNO0HY",
+                  "video_url": "https://www.youtube.com/watch?v=urlCrgNO0HY",
+                  "video_title": "Shadcn UI",
+                  "summary": null
+                },
+                {
+                  "id": "fde-react-hooks",
+                  "title": "React Hooks",
+                  "type": "video",
+                  "video_id": "xfKYYRE6-TQ",
+                  "video_url": "https://www.youtube.com/watch?v=xfKYYRE6-TQ",
+                  "video_title": "React Hooks",
+                  "summary": null
+                },
+                {
+                  "id": "fde-react-router",
+                  "title": "React Router",
+                  "type": "video",
+                  "video_id": "Ul3y1LXxzdU",
+                  "video_url": "https://www.youtube.com/watch?v=Ul3y1LXxzdU",
+                  "video_title": "React Router",
+                  "summary": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fde-deployment",
+          "title": "Deployment",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-render",
+              "title": "Deploy to Cloud (Render)",
+              "type": "video",
+              "video_id": "nOP8khZhjhk",
+              "video_url": "https://www.youtube.com/watch?v=nOP8khZhjhk",
+              "video_title": "Deploy to Cloud (Render)",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-database",
+          "title": "Database & Persistence",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-sql-nosql",
+              "title": "SQL / NoSQL",
+              "type": "video",
+              "video_id": "ZS_kXvOeQ5Y",
+              "video_url": "https://www.youtube.com/watch?v=ZS_kXvOeQ5Y",
+              "video_title": "SQL / NoSQL",
+              "summary": null
+            },
+            {
+              "id": "fde-er",
+              "title": "Entity Relationship Modeling",
+              "type": "video",
+              "video_id": "QpdhBUYk7Kk",
+              "video_url": "https://www.youtube.com/watch?v=QpdhBUYk7Kk",
+              "video_title": "Entity Relationship Modeling",
+              "summary": null
+            },
+            {
+              "id": "fde-sqlalchemy",
+              "title": "SQLAlchemy + PostgreSQL",
+              "type": "video",
+              "video_id": "neW9Y9xh4jc",
+              "video_url": "https://www.youtube.com/watch?v=neW9Y9xh4jc",
+              "video_title": "SQLAlchemy + PostgreSQL",
+              "summary": null
+            },
+            {
+              "id": "fde-alembic",
+              "title": "Alembic Migrations",
+              "type": "video",
+              "video_id": "i9RX03zFDHU",
+              "video_url": "https://www.youtube.com/watch?v=i9RX03zFDHU",
+              "video_title": "Alembic Migrations",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-others",
+          "title": "Others",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-file-storage",
+              "title": "File Storage",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-local-files",
+                  "title": "Local File Uploads",
+                  "type": "video",
+                  "video_id": "AFHfNY2iu2I",
+                  "video_url": "https://www.youtube.com/watch?v=AFHfNY2iu2I",
+                  "video_title": "Local File Uploads",
+                  "summary": null
+                },
+                {
+                  "id": "fde-supabase",
+                  "title": "Supabase Storage",
+                  "type": "video",
+                  "video_id": "HvOvdD2nX1k",
+                  "video_url": "https://www.youtube.com/watch?v=HvOvdD2nX1k",
+                  "video_title": "Supabase Storage",
+                  "summary": null
+                }
+              ]
+            },
+            {
+              "id": "fde-auth",
+              "title": "Middleware & Authentication",
+              "type": "topic",
+              "items": [
+                {
+                  "id": "fde-middleware",
+                  "title": "FastAPI Middleware",
+                  "type": "video",
+                  "video_id": "5GxQ1rLTwaU",
+                  "video_url": "https://www.youtube.com/watch?v=5GxQ1rLTwaU",
+                  "video_title": "FastAPI Middleware",
+                  "summary": null
+                },
+                {
+                  "id": "fde-cookies",
+                  "title": "Cookies & Sessions",
+                  "type": "video",
+                  "video_id": "64veb6tKTm0",
+                  "video_url": "https://www.youtube.com/watch?v=64veb6tKTm0",
+                  "video_title": "Cookies & Sessions",
+                  "summary": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fde-ci",
+          "title": "CI & Testing",
+          "type": "folder",
+          "items": [
+            {
+              "id": "fde-repl",
+              "title": "Python REPL",
+              "type": "video",
+              "video_id": "YYXdXT2l-Gg",
+              "video_url": "https://www.youtube.com/watch?v=YYXdXT2l-Gg",
+              "video_title": "Python REPL",
+              "summary": null
+            },
+            {
+              "id": "fde-pytest",
+              "title": "Pytest",
+              "type": "video",
+              "video_id": "etosV2IWBF0",
+              "video_url": "https://www.youtube.com/watch?v=etosV2IWBF0",
+              "video_title": "Pytest",
+              "summary": null
+            },
+            {
+              "id": "fde-github-actions",
+              "title": "GitHub Actions CI",
+              "type": "video",
+              "video_id": "Xwpi0ITkL3U",
+              "video_url": "https://www.youtube.com/watch?v=Xwpi0ITkL3U",
+              "video_title": "GitHub Actions CI",
+              "summary": null
+            },
+            {
+              "id": "fde-monkeypatch",
+              "title": "Monkey Patching",
+              "type": "video",
+              "video_id": "fPxfXIaBQuE",
+              "video_url": "https://www.youtube.com/watch?v=fPxfXIaBQuE",
+              "video_title": "Monkey Patching",
+              "summary": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fde-ai",
+      "title": "AI & Machine Learning",
+      "type": "folder",
+      "items": [
+        {
+          "id": "fde-llm",
+          "title": "LLM Basics",
+          "type": "video",
+          "video_id": "LPZh9BOjkQs",
+          "video_url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+          "video_title": "LLM Basics",
+          "summary": null
+        },
+        {
+          "id": "fde-custom-gpt",
+          "title": "Custom GPTs",
+          "type": "video",
+          "video_id": "KJtZARuO3JY",
+          "video_url": "https://www.youtube.com/watch?v=KJtZARuO3JY",
+          "video_title": "Custom GPTs",
+          "summary": null
+        },
+        {
+          "id": "fde-prompt",
+          "title": "Prompt Engineering",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-prompt-basics",
+              "title": "Prompt Engineering Basics",
+              "type": "video",
+              "video_id": "_ZvnD73m40o",
+              "video_url": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+              "video_title": "Prompt Engineering Basics",
+              "summary": null
+            },
+            {
+              "id": "fde-cot",
+              "title": "Chain of Thought",
+              "type": "video",
+              "video_id": "uo6y8oDrW3U",
+              "video_url": "https://youtu.be/uo6y8oDrW3U",
+              "video_title": "Chain of Thought",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-langchain",
+          "title": "LangChain",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-langchain-explained",
+              "title": "LangChain Explained",
+              "type": "video",
+              "video_id": "J7j5tCB_y4w",
+              "video_url": "https://www.youtube.com/watch?v=J7j5tCB_y4w",
+              "video_title": "LangChain Explained",
+              "summary": null
+            },
+            {
+              "id": "fde-lcel",
+              "title": "LCEL",
+              "type": "video",
+              "video_id": "v9G-h6Ygokk",
+              "video_url": "https://youtu.be/v9G-h6Ygokk",
+              "video_title": "LCEL",
+              "summary": null
+            },
+            {
+              "id": "fde-langchain-memory",
+              "title": "Memory",
+              "type": "video",
+              "video_id": "EtldFS3JbGs",
+              "video_url": "https://www.youtube.com/watch?v=EtldFS3JbGs",
+              "video_title": "Memory",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-function-calling",
+          "title": "Function Calling",
+          "type": "video",
+          "video_id": "aqdWSYWC_LI",
+          "video_url": "https://www.youtube.com/watch?v=aqdWSYWC_LI",
+          "video_title": "Function Calling",
+          "summary": null
+        },
+        {
+          "id": "fde-prompt-chaining",
+          "title": "Prompt Chaining",
+          "type": "video",
+          "video_id": "iDu0FB3nwig",
+          "video_url": "https://youtu.be/iDu0FB3nwig",
+          "video_title": "Prompt Chaining",
+          "summary": null
+        },
+        {
+          "id": "fde-rag",
+          "title": "RAG",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-rag-basic",
+              "title": "RAG Explained",
+              "type": "video",
+              "video_id": "T-D1OfcDW1M",
+              "video_url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+              "video_title": "RAG Explained",
+              "summary": null
+            },
+            {
+              "id": "fde-rag-eval",
+              "title": "RAGAS Evaluation",
+              "type": "video",
+              "video_id": "mEv-2Xnb_Wk",
+              "video_url": "https://youtu.be/mEv-2Xnb_Wk",
+              "video_title": "RAGAS Evaluation",
+              "summary": null
+            },
+            {
+              "id": "fde-rag-advanced",
+              "title": "Advanced RAG",
+              "type": "video",
+              "video_id": "3pDkcuwjTJI",
+              "video_url": "https://youtu.be/3pDkcuwjTJI",
+              "video_title": "Advanced RAG",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-vector-db",
+          "title": "Vector Databases",
+          "type": "video",
+          "video_id": "8KrTO9bS91s",
+          "video_url": "https://youtu.be/8KrTO9bS91s",
+          "video_title": "Vector Databases",
+          "summary": null
+        },
+        {
+          "id": "fde-transformers",
+          "title": "Transformer Embeddings",
+          "type": "video",
+          "video_id": "ZhAz268Hdpw",
+          "video_url": "https://youtu.be/ZhAz268Hdpw",
+          "video_title": "Transformer Embeddings",
+          "summary": null
+        },
+        {
+          "id": "fde-similarity",
+          "title": "Similarity Metrics",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-cosine",
+              "title": "Cosine Similarity",
+              "type": "video",
+              "video_id": "e9U0QAFbfLI",
+              "video_url": "https://www.youtube.com/watch?v=e9U0QAFbfLI",
+              "video_title": "Cosine Similarity",
+              "summary": null
+            },
+            {
+              "id": "fde-euclidean",
+              "title": "Euclidean Distance",
+              "type": "video",
+              "video_id": "e9U0QAFbfLI",
+              "video_url": "https://youtu.be/e9U0QAFbfLI",
+              "video_title": "Euclidean Distance",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-guardrails",
+          "title": "Guardrails",
+          "type": "video",
+          "video_id": "7V1w5gnZ-kw",
+          "video_url": "https://youtu.be/7V1w5gnZ-kw",
+          "video_title": "Guardrails",
+          "summary": null
+        },
+        {
+          "id": "fde-llm-eval",
+          "title": "LLM Evaluation",
+          "type": "video",
+          "video_id": "HAoKJT3af7Y",
+          "video_url": "https://youtu.be/HAoKJT3af7Y",
+          "video_title": "LLM Evaluation",
+          "summary": null
+        },
+        {
+          "id": "fde-governance",
+          "title": "LLM Governance",
+          "type": "video",
+          "video_id": "LgFBi5XD-Ow",
+          "video_url": "https://youtu.be/LgFBi5XD-Ow",
+          "video_title": "LLM Governance",
+          "summary": null
+        },
+        {
+          "id": "fde-security",
+          "title": "LLM Security",
+          "type": "video",
+          "video_id": "4QXtObc61Lw",
+          "video_url": "https://youtu.be/4QXtObc61Lw",
+          "video_title": "LLM Security",
+          "summary": null
+        },
+        {
+          "id": "fde-open-closed",
+          "title": "Open vs Closed Models",
+          "type": "video",
+          "video_id": "R2uqlObdAF0",
+          "video_url": "https://youtu.be/R2uqlObdAF0",
+          "video_title": "Open vs Closed Models",
+          "summary": null
+        },
+        {
+          "id": "fde-mitm",
+          "title": "MITM Proxy",
+          "type": "video",
+          "video_id": "7BXsaU42yok",
+          "video_url": "https://youtu.be/7BXsaU42yok",
+          "video_title": "MITM Proxy",
+          "summary": null
+        },
+        {
+          "id": "fde-agentic",
+          "title": "Agentic AI",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-agentic-explained",
+              "title": "Agentic AI Explained",
+              "type": "video",
+              "video_id": "YtHdaXuOAks",
+              "video_url": "https://youtu.be/YtHdaXuOAks",
+              "video_title": "Agentic AI Explained",
+              "summary": null
+            },
+            {
+              "id": "fde-multi-agent",
+              "title": "Multi-Agent Systems",
+              "type": "video",
+              "video_id": "TGNScswE0kU",
+              "video_url": "https://youtu.be/TGNScswE0kU",
+              "video_title": "Multi-Agent Systems",
+              "summary": null
+            }
+          ]
+        },
+        {
+          "id": "fde-llmops",
+          "title": "LLM Ops",
+          "type": "video",
+          "video_id": "dwu2PfVj8Xc",
+          "video_url": "https://youtu.be/dwu2PfVj8Xc",
+          "video_title": "LLM Ops",
+          "summary": null
+        },
+        {
+          "id": "fde-ml-basics",
+          "title": "ML Basics",
+          "type": "topic",
+          "items": [
+            {
+              "id": "fde-linear-regression",
+              "title": "Linear Regression",
+              "type": "video",
+              "video_id": "E0Hmnixke2g",
+              "video_url": "https://youtu.be/E0Hmnixke2g",
+              "video_title": "Linear Regression",
+              "summary": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

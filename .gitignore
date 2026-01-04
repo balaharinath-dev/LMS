@@ -1,0 +1,166 @@
+############################################
+# GLOBAL
+############################################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pid
+*.seed
+*.pid.lock
+
+############################################
+# ENV FILES / SECRETS (CRITICAL)
+############################################
+.env
+.env.*
+!.env.example
+.env.local
+.env.development
+.env.production
+.env.test
+
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+
+############################################
+# PYTHON (FastAPI)
+############################################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Mypy / Ruff / Pyright
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# FastAPI
+instance/
+*.sqlite3
+
+############################################
+# NODE / REACT / VITE / TAILWIND
+############################################
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+.npm/
+
+# Vite
+dist/
+dist-ssr/
+.vite/
+
+# React
+build/
+.cache/
+
+# Tailwind
+tailwind.config.js.bak
+
+############################################
+# TYPESCRIPT
+############################################
+*.tsbuildinfo
+
+############################################
+# DOCKER
+############################################
+docker-compose.override.yml
+docker-compose.dev.yml
+
+*.tar
+*.tar.gz
+
+############################################
+# GCP / GOOGLE CLOUD
+############################################
+# gcloud
+.gcloud/
+.gcloudignore
+.gcpsetup/
+
+# Service account keys
+**/service-account*.json
+**/gcp-key*.json
+**/*firebase-adminsdk*.json
+
+# Firebase
+.firebase/
+firebase-debug.log
+.firebaserc
+
+# Cloud Run / GKE
+kubeconfig*
+k8s/generated/
+helm/charts/
+
+############################################
+# TERRAFORM (If Used)
+############################################
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+############################################
+# IDEs & EDITORS
+############################################
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# IntelliJ / PyCharm / WebStorm
+.idea/
+*.iml
+
+############################################
+# TEST OUTPUTS
+############################################
+test-results/
+reports/
+playwright-report/
+
+############################################
+# LOGS
+############################################
+logs/
+*.log
+
+############################################
+# OS / TEMP
+############################################
+.cache/
+tmp/
+temp/
+
+############################################
+# MISC
+############################################
+*.zip
+*.rar
+*.7z
+*.gz
+*.tgz
